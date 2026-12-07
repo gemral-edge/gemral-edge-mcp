@@ -1,7 +1,7 @@
 {
   "name": "gemral-edge-mcp",
-  "version": "1.1.1",
-  "description": "Point-in-time U.S. public records: federal contracts, congressional and insider trades, lobbying.",
+  "version": "1.2.0",
+  "description": "Point-in-time fund data: Feed 1 (contracts, disclosures) & Feed 2 (AI-infrastructure footprint).",
   "type": "module",
   "bin": {
     "gemral-edge-mcp": "proxy.mjs"

@@ -1405,6 +1405,220 @@
   }
  },
  {
+  "name": "get_grid_generation",
+  "title": "Daily Grid Generation Mix & Demand",
+  "description": "Daily electricity demand forecast, actual demand, net generation, regional interchange, and generation mix across 12 fuel and storage categories (MWh) for 60 active and 70 historical U.S. balancing authorities across 13 grid regions, point-in-time by source_published_at <= as_of. Grid-authority aggregates, not linked to individual tickers or sites; pumped-storage, battery-storage, other-storage, and geothermal columns begin 2024-07-01 (null earlier). Read-only evidence.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "balancing_authority": {
+     "type": "string",
+     "description": "Balancing authority code, e.g. ERCO, PJM, CISO, FPL, MISO"
+    },
+    "grid_region": {
+     "type": "string",
+     "description": "Grid region code, e.g. TEX, MIDA, CAL, FLA, NW, SE"
+    },
+    "day": {
+     "type": "string",
+     "description": "Exact local grid day YYYY-MM-DD"
+    },
+    "since": {
+     "type": "string",
+     "description": "Start local grid day YYYY-MM-DD (inclusive)"
+    },
+    "before": {
+     "type": "string",
+     "description": "End local grid day YYYY-MM-DD (inclusive)"
+    },
+    "as_of": {
+     "type": "string",
+     "description": "Optional point-in-time cutoff (YYYY-MM-DD or ISO 8601); returns rows with source_published_at <= as_of"
+    },
+    "complete_only": {
+     "type": "boolean",
+     "default": false,
+     "description": "When true, keep only days with 22-25 hours present (is_complete = true)"
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 25
+    }
+   }
+  },
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "results": {
+     "type": "array",
+     "description": "Daily U.S. balancing-authority electricity demand, generation mix by fuel/storage (MWh), and net regional interchange, filtered by source_published_at <= as_of. Columns mwh_pumped_storage, mwh_battery_storage, mwh_other_storage, and mwh_geothermal begin on 2024-07-01 (null earlier).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+       "balancing_authority": {
+        "type": "string"
+       },
+       "grid_region": {
+        "type": "string"
+       },
+       "day": {
+        "type": "string"
+       },
+       "hours_present": {
+        "type": "integer"
+       },
+       "is_complete": {
+        "type": "boolean"
+       },
+       "mwh_demand_forecast": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_demand": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_net_generation": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_total_interchange": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_coal": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_natural_gas": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_nuclear": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_petroleum": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_hydro": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_pumped_storage": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_solar": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_wind": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_battery_storage": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_other_storage": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_geothermal": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mwh_other_fuel": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "source_published_at": {
+        "type": "string"
+       },
+       "published_at_basis": {
+        "type": "string"
+       },
+       "source_class": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "notice": {
+     "type": "string",
+     "description": "Free-tier upgrade notice; only when results are masked/delayed."
+    },
+    "history_limit": {
+     "type": "object",
+     "description": "Present when the license limits history depth: earliest_allowed date, history_days and how many older items were removed."
+    },
+    "deprecated_fields": {
+     "type": "array",
+     "description": "Present only while a renamed key is still returned next to its replacement: field (old key), replacement (new key, same value), removal (ISO date after which the old key is gone).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "truncated_lists": {
+     "type": "array",
+     "description": "Present when lists were shortened by limit or to keep the result readable: list (path inside results; [] means summed over the rows shown), shown and total rows.",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "results"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "title": "Daily Grid Generation Mix & Demand",
+   "readOnlyHint": false,
+   "openWorldHint": false,
+   "destructiveHint": false
+  }
+ },
+ {
   "name": "search_management_promises",
   "title": "Search Management Promises",
   "description": "Search quantifiable management commitments by company ticker, claim category/taxonomy, or realization status. Returns verifiable quotes, deadline windows, targets, and source regulatory filing / investor-relations document citations.",

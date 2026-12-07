@@ -1,6 +1,6 @@
 # Gemral Edge MCP server
 
-Remote MCP server for Gemral Edge: point-in-time U.S. public-record data (federal contracts, congressional and insider trades, lobbying, regulatory publications) and AI-infrastructure physical data, for AI assistants.
+Remote MCP server for Gemral Edge: point-in-time institutional datasets across Feed 1 (U.S. federal contracts, congressional and insider trades, lobbying, regulatory publications) and Feed 2 (AI-infrastructure physical footprint, including daily U.S. balancing-authority electricity generation and demand balances across 60+ active balancing authorities and 13 grid regions from U.S. federal energy and electricity statistics, 2018-07 to 2026-12), for funds and AI assistants.
 
 The server is hosted. This repository holds its public metadata (`server.json` for the official MCP Registry), connection instructions, and a small zero-dependency stdio proxy (`proxy.mjs`) for clients that only run local servers. The proxy forwards every request to the hosted server; it contains no data and no server code.
 
@@ -17,6 +17,7 @@ Known limits worth reading before you rely on the data:
 - Roughly half of events on delisted tickers have historical prices; results on delisted names can be biased upward by survivorship.
 - Permitted backup-generator MW is an upper bound on on-site backup capacity, not IT load; we do not convert it.
 - Imports are industry context by product code and origin country, not company-level shipments.
+- Daily balancing-authority generation and interchange rows are regional grid-operator aggregates rather than company-level plant output and are not directly linked to listed equities; utility-scale battery storage, pumped-storage hydro split, geothermal, other storage, and integrated-battery solar/wind splits begin 1 July 2024 (53,685 rows from July 2024 onward vs 138,826 rows from July 2018 through June 2024 under the earlier combined-hydro/wind/solar schema, where mwh_pumped_storage, mwh_battery_storage, mwh_other_storage, and mwh_geothermal are null before 1 July 2024); 191,999 historical backfill rows (is_backfill = true) carry conservative point-in-time timestamps derived as the maximum observed UTC hour-ending timestamp plus each authority's empirically measured reporting lag (36 to 264 hours) rather than live observation timestamps.
 
 ## Connect
 
@@ -61,7 +62,7 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 
 ## Tools
 
-37 tools, as returned by the server's `tools/list`:
+38 tools, as returned by the server's `tools/list`:
 
 - `get_company_exposure`
 - `get_event_expected_impact`
@@ -82,6 +83,7 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 - `get_committee_conflict_map`
 - `scan_crypto_patterns`
 - `get_physical_footprint`
+- `get_grid_generation`
 - `search_management_promises`
 - `get_open_promises`
 - `get_overdue_promises`
@@ -101,11 +103,21 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 - `get_event_countdown`
 - `verify_event_status`
 
-## Documentation
+## Institutional Evaluation & Documentation
 
+- Interactive Sample Query (Feed 1 & Feed 2): https://www.gemral.com/edge/connect?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
+- Data coverage & completeness: https://www.gemral.com/edge/data-coverage?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
+- Data preview (real sample rows): https://www.gemral.com/edge/data-preview?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
+- Public datasets & machine feeds: https://www.gemral.com/edge/datasets?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
+- Verification methodology: https://www.gemral.com/edge/methodology?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
+- API for funds & fintech: https://www.gemral.com/edge/api?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
 - Data due-diligence questionnaire (methods, coverage, known limits): https://www.gemral.com/edge-ddq.md
 - API quickstart: https://www.gemral.com/edge-api-quickstart.md
 - Data license: https://www.gemral.com/edge-api-license.md
+
+## Changelog
+
+- **v1.2.0 (2026-12-08):** Added `get_grid_generation` (Feed 2 `grid_ba_generation_daily`: daily electricity demand forecast, actual demand, net generation, regional interchange, and 12-fuel/storage generation mix across 60+ active U.S. balancing authorities and 13 grid regions, 2018-07 to 2026-12, U.S. federal energy and electricity statistics).
 
 Fields derived from map data and satellite imagery carry these attributions: "© OpenStreetMap contributors" and "Contains modified Copernicus Sentinel data 2023-2026".
 
