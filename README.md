@@ -19,11 +19,23 @@ Known limits worth reading before you rely on the data:
 - Imports are industry context by product code and origin country, not company-level shipments.
 - Daily balancing-authority generation and interchange rows are regional grid-operator aggregates rather than company-level plant output and are not directly linked to listed equities; utility-scale battery storage, pumped-storage hydro split, geothermal, other storage, and integrated-battery solar/wind splits begin 1 July 2024 (53,685 rows from July 2024 onward vs 138,826 rows from July 2018 through June 2024 under the earlier combined-hydro/wind/solar schema, where mwh_pumped_storage, mwh_battery_storage, mwh_other_storage, and mwh_geothermal are null before 1 July 2024); 191,999 historical backfill rows (is_backfill = true) carry conservative point-in-time timestamps derived as the maximum observed UTC hour-ending timestamp plus each authority's empirically measured reporting lag (36 to 264 hours) rather than live observation timestamps.
 
+## Quickstart (<= 90 seconds)
+
+Evaluate institutional **Feed 1** (U.S. federal contracts, congressional & insider disclosures, lobbying) and **Feed 2** (AI-infrastructure physical footprint) directly:
+
+1. **Preview real sample rows:** https://www.gemral.com/edge/data-preview
+2. **Sign up & generate your API key:** https://www.gemral.com/signup?next=%2Fedge%2Fapi&ref=edge_mcp
+3. **Connect your AI client** to `https://mcp.gemral.com/mcp` (via OAuth or `Authorization: Bearer <key>`).
+
+> Institutional fund licenses (full history Parquet + API) are quoted on request after trial — see https://www.gemral.com/edge/api for technical docs.
+
 ## Connect
 
 - **Server URL (streamable HTTP):** `https://mcp.gemral.com/mcp`
 - **Auth:** OAuth (clients that support MCP authorization discover it automatically) or an API key sent as `Authorization: Bearer <key>`.
-- **Keys and plans:** https://www.gemral.com/edge/pricing · questions: support@gemral.com
+- **Data preview:** https://www.gemral.com/edge/data-preview
+- **Get your API key:** https://www.gemral.com/signup?next=%2Fedge%2Fapi&ref=edge_mcp
+- **Plans & questions:** https://www.gemral.com/edge/pricing · support@gemral.com
 
 Claude (custom connector) or ChatGPT (connector): add the server URL above and sign in when prompted.
 

@@ -24,6 +24,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -83,6 +107,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -145,6 +193,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -204,6 +276,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -263,6 +359,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -344,6 +464,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -402,6 +546,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -460,6 +628,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "type": "array",
      "description": "Ranked convergence signals (public columns only; scoring weights never exposed).",
@@ -557,6 +749,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "type": "array",
      "description": "Congressional trading leaderboard rows (public columns only).",
@@ -671,6 +887,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -734,6 +974,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "type": "object",
      "description": "Machine probability forecast payload with explicit is_backtest provenance flag.",
@@ -814,6 +1078,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -884,6 +1172,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -952,6 +1264,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1025,6 +1361,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1087,6 +1447,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1159,6 +1543,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1234,6 +1642,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1322,6 +1754,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "type": "object",
      "description": "Footprint of one company. access is full or free; on free, feed_2.masked is true and the detail blocks are null or hold counts only.",
@@ -1451,6 +1907,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "type": "array",
      "description": "Daily U.S. balancing-authority electricity demand, generation mix by fuel/storage (MWh), and net regional interchange, filtered by source_published_at <= as_of. Columns mwh_pumped_storage, mwh_battery_storage, mwh_other_storage, and mwh_geothermal begin on 2024-07-01 (null earlier).",
@@ -1656,6 +2136,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1722,6 +2226,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1784,6 +2312,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1844,6 +2396,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1912,6 +2488,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -1971,6 +2571,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2030,6 +2654,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2093,6 +2741,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2159,6 +2831,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2222,6 +2918,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2291,6 +3011,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2359,6 +3103,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2435,6 +3203,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2495,6 +3287,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2565,6 +3381,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2630,6 +3470,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2689,6 +3553,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
@@ -2748,6 +3636,30 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
     "results": {
      "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
     },
