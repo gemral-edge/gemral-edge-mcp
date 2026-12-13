@@ -23,18 +23,20 @@ Known limits worth reading before you rely on the data:
 
 Evaluate institutional **Feed 1** (U.S. federal contracts, congressional & insider disclosures, lobbying) and **Feed 2** (AI-infrastructure physical footprint) directly:
 
-1. **Preview real sample rows:** https://www.gemral.com/edge/data-preview
-2. **Sign up & generate your API key:** https://www.gemral.com/signup?next=%2Fedge%2Fapi&ref=edge_mcp
-3. **Connect your AI client** to `https://mcp.gemral.com/mcp` (via OAuth or `Authorization: Bearer <key>`).
+1. **Preview real sample rows:** https://www.gemral.com/edge/data-preview?ref=edge_mcp
+2. **Sign up & connect in 1 click:** https://www.gemral.com/signup?next=%2Fedge%2Fconnect&ref=edge_mcp
+3. **Interactive connector & setup guide:** https://www.gemral.com/edge/connect?ref=edge_mcp
+4. **Connect your AI client** to `https://mcp.gemral.com/mcp` (via OAuth or `Authorization: Bearer <key>`).
 
 > Institutional fund licenses (full history Parquet + API) are quoted on request after trial — see https://www.gemral.com/edge/api for technical docs.
 
 ## Connect
 
+- **One-click connect & setup:** https://www.gemral.com/edge/connect?ref=edge_mcp
 - **Server URL (streamable HTTP):** `https://mcp.gemral.com/mcp`
 - **Auth:** OAuth (clients that support MCP authorization discover it automatically) or an API key sent as `Authorization: Bearer <key>`.
-- **Data preview:** https://www.gemral.com/edge/data-preview
-- **Get your API key:** https://www.gemral.com/signup?next=%2Fedge%2Fapi&ref=edge_mcp
+- **Data preview:** https://www.gemral.com/edge/data-preview?ref=edge_mcp
+- **Get started / sign up:** https://www.gemral.com/signup?next=%2Fedge%2Fconnect&ref=edge_mcp
 - **Plans & questions:** https://www.gemral.com/edge/pricing · support@gemral.com
 
 Claude (custom connector) or ChatGPT (connector): add the server URL above and sign in when prompted.
@@ -74,7 +76,7 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 
 ## Tools
 
-38 tools, as returned by the server's `tools/list`:
+39 tools, as returned by the server's `tools/list`:
 
 - `get_company_exposure`
 - `get_event_expected_impact`
@@ -96,6 +98,7 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 - `scan_crypto_patterns`
 - `get_physical_footprint`
 - `get_grid_generation`
+- `get_energy_regulatory_filings`
 - `search_management_promises`
 - `get_open_promises`
 - `get_overdue_promises`

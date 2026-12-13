@@ -2099,6 +2099,222 @@
   }
  },
  {
+  "name": "get_energy_regulatory_filings",
+  "title": "Federal Energy Regulatory Filings",
+  "description": "Daily point-in-time U.S. federal energy, electric-grid, natural-gas pipeline, oil pipeline, and hydroelectric regulatory docket filings from federal_regulatory_publications, filtered by source_published_at <= as_of (06:00 New York time on publication_date). Covers 5 sectors, deterministic event_kind and stage classifications, base/all docket filters, and verified parent/operator equity tickers where applicable (municipal utilities, joint ventures, and unlisted subsidiaries carry ticker = null). Read-only evidence.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "sector": {
+     "type": "string",
+     "enum": [
+      "hydroelectric",
+      "electric_grid",
+      "natural_gas_pipeline",
+      "cross_sector",
+      "oil_pipeline"
+     ],
+     "description": "Energy regulatory sector"
+    },
+    "event_kind": {
+     "type": "string",
+     "description": "Deterministic filing classification, e.g. environmental_review, tariff_or_rate, certificate_application, hydro_licensing"
+    },
+    "stage": {
+     "type": "string",
+     "description": "Procedural stage, e.g. application_or_filing, scoping_or_comment, environmental_assessment, issued_or_effective"
+    },
+    "ticker": {
+     "type": "string",
+     "description": "Stock ticker, e.g. WMB, BRK-B, SO, TRP"
+    },
+    "docket_base": {
+     "type": "string",
+     "description": "Base docket identifier, e.g. CP26-576, P-15372, ER26-1"
+    },
+    "all_dockets": {
+     "type": "string",
+     "description": "Match any docket in all_dockets array, e.g. CP26-576 or CP26-576-000"
+    },
+    "since": {
+     "type": "string",
+     "description": "Start publication_date YYYY-MM-DD (inclusive)"
+    },
+    "before": {
+     "type": "string",
+     "description": "End publication_date YYYY-MM-DD (inclusive)"
+    },
+    "as_of": {
+     "type": "string",
+     "description": "Optional point-in-time cutoff (YYYY-MM-DD or ISO 8601); returns rows with source_published_at <= as_of"
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 20
+    }
+   }
+  },
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "results": {
+     "type": "array",
+     "description": "Point-in-time U.S. federal energy, electric-grid, natural-gas pipeline, oil pipeline, and hydroelectric regulatory docket filings, filtered by source_published_at <= as_of (06:00 America/New_York on publication_date).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+       "record_key": {
+        "type": "string"
+       },
+       "document_number": {
+        "type": "string"
+       },
+       "docket_no": {
+        "type": "string"
+       },
+       "docket_base": {
+        "type": "string"
+       },
+       "docket_prefix": {
+        "type": "string"
+       },
+       "sector": {
+        "type": "string"
+       },
+       "all_dockets": {
+        "type": "array"
+       },
+       "publication_type": {
+        "type": "string"
+       },
+       "title": {
+        "type": "string"
+       },
+       "title_lead": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "action": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "abstract": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "publication_date": {
+        "type": "string"
+       },
+       "event_kind": {
+        "type": "string"
+       },
+       "stage": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "topics": {
+        "type": "array"
+       },
+       "kind_rule": {
+        "type": "string"
+       },
+       "ticker": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "ticker_basis": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "source_published_at": {
+        "type": "string"
+       },
+       "published_at_basis": {
+        "type": "string"
+       },
+       "source": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "notice": {
+     "type": "string",
+     "description": "Free-tier upgrade notice; only when results are masked/delayed."
+    },
+    "history_limit": {
+     "type": "object",
+     "description": "Present when the license limits history depth: earliest_allowed date, history_days and how many older items were removed."
+    },
+    "deprecated_fields": {
+     "type": "array",
+     "description": "Present only while a renamed key is still returned next to its replacement: field (old key), replacement (new key, same value), removal (ISO date after which the old key is gone).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "truncated_lists": {
+     "type": "array",
+     "description": "Present when lists were shortened by limit or to keep the result readable: list (path inside results; [] means summed over the rows shown), shown and total rows.",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "results"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "title": "Federal Energy Regulatory Filings",
+   "readOnlyHint": false,
+   "openWorldHint": false,
+   "destructiveHint": false
+  }
+ },
+ {
   "name": "search_management_promises",
   "title": "Search Management Promises",
   "description": "Search quantifiable management commitments by company ticker, claim category/taxonomy, or realization status. Returns verifiable quotes, deadline windows, targets, and source regulatory filing / investor-relations document citations.",
