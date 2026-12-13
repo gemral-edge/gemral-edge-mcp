@@ -1,6 +1,6 @@
 {
   "name": "gemral-edge-mcp",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Point-in-time fund data: Feed 1 (contracts, disclosures) & Feed 2 (AI-infrastructure footprint).",
   "type": "module",
   "bin": {

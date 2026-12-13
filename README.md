@@ -1,6 +1,6 @@
 # Gemral Edge MCP server
 
-Remote MCP server for Gemral Edge: point-in-time institutional datasets across Feed 1 (U.S. federal contracts, congressional and insider trades, lobbying, regulatory publications) and Feed 2 (AI-infrastructure physical footprint, including daily U.S. balancing-authority electricity generation and demand balances across 60+ active balancing authorities and 13 grid regions from U.S. federal energy and electricity statistics, 2018-07 to 2026-12), for funds and AI assistants.
+Remote MCP server for Gemral Edge: point-in-time institutional datasets across Feed 1 (U.S. federal contracts, congressional and insider trades, lobbying, regulatory publications) and Feed 2 (AI-infrastructure physical footprint, including daily U.S. balancing-authority electricity generation/demand balances and bilateral transmission interchange across 349 directed corridors, 60+ active balancing authorities, and 13 grid regions from U.S. federal energy and electricity statistics, 2018-07 to 2026-12), for funds and AI assistants.
 
 The server is hosted. This repository holds its public metadata (`server.json` for the official MCP Registry), connection instructions, and a small zero-dependency stdio proxy (`proxy.mjs`) for clients that only run local servers. The proxy forwards every request to the hosted server; it contains no data and no server code.
 
@@ -76,7 +76,7 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 
 ## Tools
 
-39 tools, as returned by the server's `tools/list`:
+41 tools, as returned by the server's `tools/list`:
 
 - `get_company_exposure`
 - `get_event_expected_impact`
@@ -98,7 +98,9 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 - `scan_crypto_patterns`
 - `get_physical_footprint`
 - `get_grid_generation`
+- `get_grid_interchange`
 - `get_energy_regulatory_filings`
+- `get_taiwan_monthly_revenue`
 - `search_management_promises`
 - `get_open_promises`
 - `get_overdue_promises`
@@ -132,6 +134,7 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 
 ## Changelog
 
+- **v1.3.0 (2026-12-14):** Added `get_grid_interchange` (Feed 2 `edge_grid_interchange_daily`: daily bilateral electricity transmission interchange across 349 directed corridors linking 70 historical / 60 active U.S. balancing authorities and 78 interconnected neighbors including Canada and Mexico, 2018-07 to 2026-12, U.S. federal energy and electricity statistics), plus `get_energy_regulatory_filings` and `get_taiwan_monthly_revenue`.
 - **v1.2.0 (2026-12-08):** Added `get_grid_generation` (Feed 2 `grid_ba_generation_daily`: daily electricity demand forecast, actual demand, net generation, regional interchange, and 12-fuel/storage generation mix across 60+ active U.S. balancing authorities and 13 grid regions, 2018-07 to 2026-12, U.S. federal energy and electricity statistics).
 
 Fields derived from map data and satellite imagery carry these attributions: "© OpenStreetMap contributors" and "Contains modified Copernicus Sentinel data 2023-2026".

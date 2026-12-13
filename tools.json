@@ -2099,6 +2099,128 @@
   }
  },
  {
+  "name": "get_grid_interchange",
+  "title": "Daily Bilateral Grid Interchange",
+  "description": "Daily bilateral electricity transmission interchange (net MWh, gross export/import MWh, peak hourly export/import MW, exporting/importing hour counts) across 349 directed corridors linking 70 historical (60 active) U.S. balancing authorities and 78 interconnected neighbors including Canada and Mexico, from federal_energy_statistics (2018-07 to 2026-12), filtered point-in-time by source_published_at <= as_of. Corridor-level aggregates, not linked to individual tickers. Read-only evidence.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "balancing_authority": {
+     "type": "string",
+     "description": "Reporting balancing authority code, e.g. ERCO, PJM, CISO, MISO"
+    },
+    "interconnected_ba": {
+     "type": "string",
+     "description": "Directly interconnected neighbor code, e.g. MISO, CEN, HQT, SWPP"
+    },
+    "grid_region": {
+     "type": "string",
+     "description": "Reporting grid region code, e.g. TEX, MIDA, NW, NE, CAL"
+    },
+    "interconnected_region": {
+     "type": "string",
+     "description": "Interconnected region code (including CAN, MEX)"
+    },
+    "inter_region_only": {
+     "type": "boolean",
+     "description": "If true, return only inter-region or cross-border corridors"
+    },
+    "day": {
+     "type": "string",
+     "description": "Exact operating date YYYY-MM-DD"
+    },
+    "since": {
+     "type": "string",
+     "description": "Start date YYYY-MM-DD (inclusive)"
+    },
+    "before": {
+     "type": "string",
+     "description": "End date YYYY-MM-DD (inclusive)"
+    },
+    "as_of": {
+     "type": "string",
+     "description": "Optional point-in-time cutoff (YYYY-MM-DD or ISO 8601); returns rows with source_published_at <= as_of"
+    },
+    "complete_only": {
+     "type": "boolean",
+     "description": "If true, return only days with 22-25 hourly observations"
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 25
+    }
+   }
+  },
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "results": {
+     "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
+    },
+    "notice": {
+     "type": "string",
+     "description": "Free-tier upgrade notice; only when results are masked/delayed."
+    },
+    "history_limit": {
+     "type": "object",
+     "description": "Present when the license limits history depth: earliest_allowed date, history_days and how many older items were removed."
+    },
+    "deprecated_fields": {
+     "type": "array",
+     "description": "Present only while a renamed key is still returned next to its replacement: field (old key), replacement (new key, same value), removal (ISO date after which the old key is gone).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "truncated_lists": {
+     "type": "array",
+     "description": "Present when lists were shortened by limit or to keep the result readable: list (path inside results; [] means summed over the rows shown), shown and total rows.",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "results"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "title": "Daily Bilateral Grid Interchange",
+   "readOnlyHint": false,
+   "openWorldHint": false,
+   "destructiveHint": false
+  }
+ },
+ {
   "name": "get_energy_regulatory_filings",
   "title": "Federal Energy Regulatory Filings",
   "description": "Daily point-in-time U.S. federal energy, electric-grid, natural-gas pipeline, oil pipeline, and hydroelectric regulatory docket filings from federal_regulatory_publications, filtered by source_published_at <= as_of (06:00 New York time on publication_date). Covers 5 sectors, deterministic event_kind and stage classifications, base/all docket filters, and verified parent/operator equity tickers where applicable (municipal utilities, joint ventures, and unlisted subsidiaries carry ticker = null). Read-only evidence.",
@@ -2309,6 +2431,270 @@
   },
   "annotations": {
    "title": "Federal Energy Regulatory Filings",
+   "readOnlyHint": false,
+   "openWorldHint": false,
+   "destructiveHint": false
+  }
+ },
+ {
+  "name": "get_taiwan_monthly_revenue",
+  "title": "Taiwan AI Hardware Monthly Revenue & Supplier Links",
+  "description": "Monthly revenue (thousand TWD) across 111 Taiwan-listed AI-hardware makers filtered by 17 ai_role categories, exchange (TWSE/TPEx), company_code, or U.S. customer ticker, joined point-in-time with verbatim annual-report supplier links. Long monthly history covers only four U.S.-listed or ADR makers furnishing periodic reports from Dec 2017 or May 2018 (TSMC, UMC, ChipMOS, ASE); the 107 open-data makers start Oct or Nov 2026 and are not backfilled. Read-only evidence.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "ai_role": {
+     "type": "string",
+     "enum": [
+      "foundry",
+      "osat",
+      "server_odm",
+      "ems",
+      "server_brand",
+      "substrate",
+      "power_cooling",
+      "networking_odm",
+      "pcb_ccl",
+      "server_hardware",
+      "interconnect",
+      "test_equipment",
+      "asic_design",
+      "bmc_chip",
+      "memory",
+      "optical_transceiver",
+      "semicap_equipment"
+     ],
+     "description": "Supply-chain role filter (all 17 Taiwan AI-hardware roles supported)"
+    },
+    "company_code": {
+     "type": "string",
+     "description": "4-digit Taiwan stock code, e.g. 2330, 5274, 2308"
+    },
+    "exchange": {
+     "type": "string",
+     "enum": [
+      "TWSE",
+      "TPEx"
+     ],
+     "description": "Taiwan listing board (TWSE main board or TPEx over-the-counter)"
+    },
+    "us_ticker": {
+     "type": "string",
+     "description": "U.S. ticker: direct listing (TSM, UMC, ASX, IMOS) or verified annual-report supplier link (e.g. NVDA, AMD, AVGO, MU, ANET, AAPL)"
+    },
+    "source_class": {
+     "type": "string",
+     "enum": [
+      "foreign_listed_company_open_data",
+      "securities_regulatory_filings"
+     ],
+     "description": "Disclosed source category"
+    },
+    "linked_only": {
+     "type": "boolean",
+     "description": "If true, return only makers with a direct U.S. listing or verified annual-report supplier link"
+    },
+    "since": {
+     "type": "string",
+     "description": "Start revenue month YYYY-MM or YYYY-MM-DD (inclusive)"
+    },
+    "before": {
+     "type": "string",
+     "description": "End revenue month YYYY-MM or YYYY-MM-DD (inclusive)"
+    },
+    "as_of": {
+     "type": "string",
+     "description": "Optional point-in-time cutoff (YYYY-MM-DD or ISO 8601); filters both revenue and supplier links by source_published_at <= as_of"
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 25
+    }
+   }
+  },
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "results": {
+     "type": "array",
+     "description": "Point-in-time monthly revenue (thousand TWD) across 111 Taiwan-listed AI-hardware makers and 17 supply-chain roles, joined with verified U.S. annual-report supplier links (source_published_at <= as_of).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+       "record_key": {
+        "type": "string"
+       },
+       "company_code": {
+        "type": "string"
+       },
+       "exchange": {
+        "type": "string"
+       },
+       "company_name_en": {
+        "type": "string"
+       },
+       "company_name_native": {
+        "type": "string"
+       },
+       "ai_role": {
+        "type": "string"
+       },
+       "listing": {
+        "type": "string"
+       },
+       "us_ticker": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "basis": {
+        "type": "string"
+       },
+       "period": {
+        "type": "string"
+       },
+       "revenue_twd_thousand": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "prev_month_twd_thousand": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "prior_year_twd_thousand": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "mom_pct": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "yoy_pct": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "ytd_twd_thousand": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "ytd_prior_year_twd_thousand": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "ytd_yoy_pct": {
+        "type": [
+         "number",
+         "null"
+        ]
+       },
+       "source_report_date": {
+        "type": "string"
+       },
+       "source_published_at": {
+        "type": "string"
+       },
+       "published_at_basis": {
+        "type": "string"
+       },
+       "source_class": {
+        "type": "string"
+       },
+       "attribution": {
+        "type": "string"
+       },
+       "supplier_links_count": {
+        "type": "integer"
+       },
+       "us_customer_tickers": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "supplier_links": {
+        "type": "array",
+        "items": {
+         "type": "object",
+         "additionalProperties": true
+        }
+       }
+      }
+     }
+    },
+    "notice": {
+     "type": "string",
+     "description": "Free-tier upgrade notice; only when results are masked/delayed."
+    },
+    "history_limit": {
+     "type": "object",
+     "description": "Present when the license limits history depth: earliest_allowed date, history_days and how many older items were removed."
+    },
+    "deprecated_fields": {
+     "type": "array",
+     "description": "Present only while a renamed key is still returned next to its replacement: field (old key), replacement (new key, same value), removal (ISO date after which the old key is gone).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "truncated_lists": {
+     "type": "array",
+     "description": "Present when lists were shortened by limit or to keep the result readable: list (path inside results; [] means summed over the rows shown), shown and total rows.",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "results"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "title": "Taiwan AI Hardware Monthly Revenue & Supplier Links",
    "readOnlyHint": false,
    "openWorldHint": false,
    "destructiveHint": false
