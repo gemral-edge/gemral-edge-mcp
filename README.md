@@ -23,20 +23,20 @@ Known limits worth reading before you rely on the data:
 
 Evaluate institutional **Feed 1** (U.S. federal contracts, congressional & insider disclosures, lobbying) and **Feed 2** (AI-infrastructure physical footprint) directly:
 
-1. **Preview real sample rows:** https://www.gemral.com/edge/data-preview?ref=edge_mcp
-2. **Sign up & connect in 1 click:** https://www.gemral.com/signup?next=%2Fedge%2Fconnect&ref=edge_mcp
-3. **Interactive connector & setup guide:** https://www.gemral.com/edge/connect?ref=edge_mcp
+1. **Preview real sample rows:** https://www.gemral.com/edge/data-preview?utm_source=edge_mcp&utm_medium=directory&utm_campaign=s8_1214_mcp_v130
+2. **Sign up & connect in 1 click:** https://www.gemral.com/signup?utm_source=edge_mcp&utm_medium=directory&utm_campaign=s8_1214_mcp_v130
+3. **Interactive connector & setup guide:** https://www.gemral.com/edge/connect?utm_source=edge_mcp&utm_medium=directory&utm_campaign=s8_1214_mcp_v130
 4. **Connect your AI client** to `https://mcp.gemral.com/mcp` (via OAuth or `Authorization: Bearer <key>`).
 
 > Institutional fund licenses (full history Parquet + API) are quoted on request after trial — see https://www.gemral.com/edge/api for technical docs.
 
 ## Connect
 
-- **One-click connect & setup:** https://www.gemral.com/edge/connect?ref=edge_mcp
+- **One-click connect & setup:** https://www.gemral.com/edge/connect?utm_source=edge_mcp&utm_medium=directory&utm_campaign=s8_1214_mcp_v130
 - **Server URL (streamable HTTP):** `https://mcp.gemral.com/mcp`
 - **Auth:** OAuth (clients that support MCP authorization discover it automatically) or an API key sent as `Authorization: Bearer <key>`.
-- **Data preview:** https://www.gemral.com/edge/data-preview?ref=edge_mcp
-- **Get started / sign up:** https://www.gemral.com/signup?next=%2Fedge%2Fconnect&ref=edge_mcp
+- **Data preview:** https://www.gemral.com/edge/data-preview?utm_source=edge_mcp&utm_medium=directory&utm_campaign=s8_1214_mcp_v130
+- **Get started / sign up:** https://www.gemral.com/signup?utm_source=edge_mcp&utm_medium=directory&utm_campaign=s8_1214_mcp_v130
 - **Plans & questions:** https://www.gemral.com/edge/pricing · support@gemral.com
 
 Claude (custom connector) or ChatGPT (connector): add the server URL above and sign in when prompted.
@@ -122,12 +122,13 @@ Without `GEMRAL_EDGE_API_KEY` the proxy still answers `tools/list` from the bund
 
 ## Institutional Evaluation & Documentation
 
-- Interactive Sample Query (Feed 1 & Feed 2): https://www.gemral.com/edge/connect?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
-- Data coverage & completeness: https://www.gemral.com/edge/data-coverage?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
-- Data preview (real sample rows): https://www.gemral.com/edge/data-preview?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
-- Public datasets & machine feeds: https://www.gemral.com/edge/datasets?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
-- Verification methodology: https://www.gemral.com/edge/methodology?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
-- API for funds & fintech: https://www.gemral.com/edge/api?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1375
+- Interactive Sample Query (Feed 1 & Feed 2): https://www.gemral.com/edge/connect?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
+- Data coverage & completeness: https://www.gemral.com/edge/data-coverage?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
+- Data preview (real sample rows): https://www.gemral.com/edge/data-preview?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
+- Public datasets & machine feeds: https://www.gemral.com/edge/datasets?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
+- Verification methodology: https://www.gemral.com/edge/methodology?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
+- Public track record: https://www.gemral.com/edge/track-record?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
+- API for funds & fintech: https://www.gemral.com/edge/api?utm_source=mcp_directory&utm_medium=referral&utm_campaign=fund_pages_v1384
 - Data due-diligence questionnaire (methods, coverage, known limits): https://www.gemral.com/edge-ddq.md
 - API quickstart: https://www.gemral.com/edge-api-quickstart.md
 - Data license: https://www.gemral.com/edge-api-license.md
