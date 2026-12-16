@@ -24,9 +24,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -44,6 +77,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -107,9 +168,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -127,6 +221,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -193,9 +315,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -213,6 +368,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -276,9 +459,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -296,6 +512,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -359,9 +603,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -379,6 +656,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -464,9 +769,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -484,6 +822,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -546,9 +912,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -566,6 +965,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -628,9 +1055,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -648,6 +1108,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -749,9 +1237,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -769,6 +1290,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -887,9 +1436,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -907,6 +1489,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -974,9 +1584,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -994,6 +1637,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1078,9 +1749,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1098,6 +1802,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1172,9 +1904,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1192,6 +1957,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1264,9 +2057,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1284,6 +2110,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1361,9 +2215,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1381,6 +2268,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1447,9 +2362,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1467,6 +2415,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1543,9 +2519,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1563,6 +2572,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1642,9 +2679,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1662,6 +2732,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1754,9 +2852,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1774,6 +2905,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -1907,9 +3066,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -1927,6 +3119,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2156,9 +3376,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -2176,6 +3429,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2215,6 +3496,200 @@
   },
   "annotations": {
    "title": "Daily Bilateral Grid Interchange",
+   "readOnlyHint": false,
+   "openWorldHint": false,
+   "destructiveHint": false
+  }
+ },
+ {
+  "name": "get_nuclear_outages",
+  "title": "Daily U.S. Nuclear Plant Capacity & Outage Status",
+  "description": "Daily point-in-time U.S. nuclear power-plant capacity, outage MW/percentage, and unit-status counts (total, offline, derated) from federal_energy_statistics, filtered by source_published_at <= as_of. Covers national totals (scope=us) and 61 individual U.S. nuclear plants (scope=plant) with PIT-resolved equity tickers where applicable. Read-only evidence.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "scope": {
+     "type": "string",
+     "enum": [
+      "us",
+      "plant"
+     ],
+     "description": "Aggregation scope: us (national total) or plant (individual nuclear plant)"
+    },
+    "plant_id": {
+     "type": "integer",
+     "minimum": 1,
+     "description": "Numeric plant ID, e.g. 2410 (PSEG Salem), 6099 (Diablo Canyon)"
+    },
+    "ticker": {
+     "type": "string",
+     "description": "PIT equity owner ticker, e.g. CEG, PEG, PCG, ETR, EVRG, DUK, NEE, SO, VST"
+    },
+    "state": {
+     "type": "string",
+     "description": "Two-letter U.S. state code (e.g. NJ, CA, IL, PA) or US"
+    },
+    "balancing_authority": {
+     "type": "string",
+     "description": "Balancing authority code, e.g. PJM, MISO, TVA, CISO, ERCO"
+    },
+    "nerc_region": {
+     "type": "string",
+     "description": "NERC reliability region, e.g. RFC, SERC, WECC, MRO, NPCC, TRE"
+    },
+    "outage_only": {
+     "type": "boolean",
+     "description": "When true, return only rows with outage_mw > 0"
+    },
+    "day": {
+     "type": "string",
+     "description": "Exact UTC/report date YYYY-MM-DD"
+    },
+    "since": {
+     "type": "string",
+     "description": "Start date YYYY-MM-DD (inclusive)"
+    },
+    "before": {
+     "type": "string",
+     "description": "End date YYYY-MM-DD (inclusive)"
+    },
+    "as_of": {
+     "type": "string",
+     "description": "Point-in-time cutoff (YYYY-MM-DD or ISO 8601 date-time); defaults to now"
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 25,
+     "description": "Max rows to return (1-100)"
+    }
+   },
+   "required": []
+  },
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "results": {
+     "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
+    },
+    "notice": {
+     "type": "string",
+     "description": "Free-tier upgrade notice; only when results are masked/delayed."
+    },
+    "history_limit": {
+     "type": "object",
+     "description": "Present when the license limits history depth: earliest_allowed date, history_days and how many older items were removed."
+    },
+    "deprecated_fields": {
+     "type": "array",
+     "description": "Present only while a renamed key is still returned next to its replacement: field (old key), replacement (new key, same value), removal (ISO date after which the old key is gone).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "truncated_lists": {
+     "type": "array",
+     "description": "Present when lists were shortened by limit or to keep the result readable: list (path inside results; [] means summed over the rows shown), shown and total rows.",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "results"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "title": "Daily U.S. Nuclear Plant Capacity & Outage Status",
    "readOnlyHint": false,
    "openWorldHint": false,
    "destructiveHint": false
@@ -2281,9 +3756,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -2301,6 +3809,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2517,9 +4053,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -2537,6 +4106,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2738,9 +4335,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -2758,6 +4388,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2828,9 +4486,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -2848,6 +4539,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2914,9 +4633,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -2934,6 +4686,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -2998,9 +4778,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3018,6 +4831,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3090,9 +4931,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3110,6 +4984,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3173,9 +5075,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3193,6 +5128,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3256,9 +5219,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3276,6 +5272,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3343,9 +5367,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3363,6 +5420,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3433,9 +5518,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3453,6 +5571,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3520,9 +5666,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3540,6 +5719,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3613,9 +5820,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3633,6 +5873,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3705,9 +5973,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3725,6 +6026,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3805,9 +6134,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3825,6 +6187,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3889,9 +6279,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -3909,6 +6332,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -3983,9 +6434,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -4003,6 +6487,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -4072,9 +6584,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -4092,6 +6637,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -4155,9 +6728,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -4175,6 +6781,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
@@ -4238,9 +6872,42 @@
   "outputSchema": {
    "type": "object",
    "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
     "web_links": {
      "type": "array",
-     "description": "Direct Gemral web view and Feed 1 / Feed 2 dataset preview links with UTM parameters.",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
      "items": {
       "type": "object",
       "properties": {
@@ -4258,6 +6925,34 @@
        "kind",
        "label",
        "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
       ],
       "additionalProperties": false
      }
