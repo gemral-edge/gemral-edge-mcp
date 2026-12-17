@@ -4298,6 +4298,193 @@
   }
  },
  {
+  "name": "get_reservoir_storage",
+  "title": "Western U.S. Monthly Reservoir Water Storage",
+  "description": "Monthly point-in-time water storage (acre-feet), rated capacity, 1991-2020 30-year median storage, percentage of capacity/median, and storage anomaly across 335 reservoirs in 12 Western U.S. states and 9 HUC2 hydrological basins from federal_water_resources_statistics, mapped to Western power-grid regions (NWPP, CAISO, SW, WECC) and filtered by source_published_at <= as_of. Read-only evidence.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "state": {
+     "type": "string",
+     "description": "Two-letter Western U.S. state code (e.g. CA, CO, AZ, OR, UT, WA, MT, ID, NV, NM, WY, SD)"
+    },
+    "huc2": {
+     "type": "string",
+     "description": "2-digit hydrological region code (09, 10, 11, 13, 14, 15, 16, 17, 18)"
+    },
+    "grid_region": {
+     "type": "string",
+     "enum": [
+      "NWPP",
+      "CAISO",
+      "SW",
+      "WECC"
+     ],
+     "description": "Western power-grid region filter (NWPP, CAISO, SW, or WECC for all Western Interconnection)"
+    },
+    "station_id": {
+     "type": "string",
+     "description": "Reservoir station identifier, e.g. 09379900 (Lake Powell), 10337000 (Lake Tahoe)"
+    },
+    "reservoir_name": {
+     "type": "string",
+     "description": "Case-insensitive substring match on reservoir name, e.g. Powell, Tahoe, Shasta"
+    },
+    "below_median_only": {
+     "type": "boolean",
+     "description": "When true, return only rows where pct_of_median < 100"
+    },
+    "since": {
+     "type": "string",
+     "description": "Start observation month/date YYYY-MM or YYYY-MM-DD (inclusive)"
+    },
+    "before": {
+     "type": "string",
+     "description": "End observation month/date YYYY-MM or YYYY-MM-DD (inclusive)"
+    },
+    "as_of": {
+     "type": "string",
+     "description": "Optional point-in-time cutoff (YYYY-MM-DD or ISO 8601); filters by source_published_at <= as_of"
+    },
+    "limit": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 100,
+     "default": 25,
+     "description": "Max rows to return (1-100)"
+    }
+   },
+   "required": []
+  },
+  "outputSchema": {
+   "type": "object",
+   "properties": {
+    "next_step": {
+     "type": [
+      "object",
+      "null"
+     ],
+     "description": "Primary interactive Gemral web view for this tool.",
+     "properties": {
+      "kind": {
+       "type": "string"
+      },
+      "label": {
+       "type": "string"
+      },
+      "url": {
+       "type": "string"
+      }
+     },
+     "additionalProperties": false
+    },
+    "preview_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to live Feed 1 and Feed 2 dataset preview (/edge/data-preview)."
+    },
+    "connect_url": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "Direct URL to interactive connector setup (/edge/connect)."
+    },
+    "web_links": {
+     "type": "array",
+     "description": "Direct Gemral web view, Feed 1 / Feed 2 dataset preview, and connector links with UTM parameters.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "kind": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "kind",
+       "label",
+       "url"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "inline_anchors": {
+     "type": "array",
+     "description": "Per-entity Markdown links for inline citation next to tickers or catalysts.",
+     "items": {
+      "type": "object",
+      "properties": {
+       "entity": {
+        "type": "string"
+       },
+       "label": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "markdown_link": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "entity",
+       "label",
+       "url",
+       "markdown_link"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "results": {
+     "description": "Tool result payload (read-only evidence). Shape varies by tool; scoring weights are never exposed."
+    },
+    "notice": {
+     "type": "string",
+     "description": "Free-tier upgrade notice; only when results are masked/delayed."
+    },
+    "history_limit": {
+     "type": "object",
+     "description": "Present when the license limits history depth: earliest_allowed date, history_days and how many older items were removed."
+    },
+    "deprecated_fields": {
+     "type": "array",
+     "description": "Present only while a renamed key is still returned next to its replacement: field (old key), replacement (new key, same value), removal (ISO date after which the old key is gone).",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    },
+    "truncated_lists": {
+     "type": "array",
+     "description": "Present when lists were shortened by limit or to keep the result readable: list (path inside results; [] means summed over the rows shown), shown and total rows.",
+     "items": {
+      "type": "object",
+      "additionalProperties": true
+     }
+    }
+   },
+   "required": [
+    "results"
+   ],
+   "additionalProperties": false
+  },
+  "annotations": {
+   "title": "Western U.S. Monthly Reservoir Water Storage",
+   "readOnlyHint": false,
+   "openWorldHint": false,
+   "destructiveHint": false
+  }
+ },
+ {
   "name": "search_management_promises",
   "title": "Search Management Promises",
   "description": "Search quantifiable management commitments by company ticker, claim category/taxonomy, or realization status. Returns verifiable quotes, deadline windows, targets, and source regulatory filing / investor-relations document citations.",
